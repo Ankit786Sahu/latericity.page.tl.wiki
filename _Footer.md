@@ -1,0 +1,1 @@
+https://www.linkedin.com/posts/deccanherald_gold-at-2-week-high-as-us-dollar-slips-on-activity-6757918402926407680-POXj
